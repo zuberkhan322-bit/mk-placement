@@ -1,0 +1,270 @@
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero-section {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+
+  padding: 25px 0 22px;
+}
+
+.hero-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  object-fit: cover;
+  object-position: center right;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    90deg,
+    #eaf4fa 0%,
+    rgba(234, 244, 250, 0.98) 24%,
+    rgba(234, 244, 250, 0.90) 36%,
+    rgba(234, 244, 250, 0.45) 49%,
+    rgba(234, 244, 250, 0.05) 65%,
+    transparent 100%
+  );
+}
+
+.hero-container {
+  position: relative;
+  z-index: 2;
+}
+
+/* =====================================
+   HERO CONTENT
+===================================== */
+
+.hero-content {
+  width: 58%;
+}
+
+.hero-label {
+  display: inline-block;
+  color: #102b45;
+  font-size: var(--font-small);
+  font-weight: 700;
+  letter-spacing: 2px;
+  line-height: 1.5;
+  margin-top: 30px;
+}
+
+.hero-content h1 {
+  color: #102b45;
+  font-size: var(--font-hero-title);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -2px;
+  margin: 30px 0 35px;
+}
+
+.hero-content h1 span {
+  color: #087f78;
+}
+
+.hero-description {
+  max-width: 600px;
+    color: #253c4c;
+    font-size: 1.35rem;
+    line-height: 1.5;
+}
+
+/* =====================================
+   HERO BUTTONS
+===================================== */
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 50px;
+  margin-bottom: 30px;
+}
+
+.hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  padding: 11px 19px;
+
+  border: 1px solid #087f78;
+  border-radius: 5px;
+
+  font-size: var(--font-small);
+  font-weight: 700;
+  text-decoration: none;
+
+  transition: background-color 0.25s ease,
+              color 0.25s ease;
+}
+
+.hero-btn span {
+  font-size: 17px;
+}
+
+.hero-btn-primary {
+  display: none;
+  background: #087f78;
+  color: #ffffff;
+}
+
+.hero-btn-primary:hover {
+  background: #075f5a;
+}
+
+.hero-btn-secondary {
+  background: #087f78;
+  color: #ffffff;
+}
+
+.hero-btn-secondary:hover {
+  background: #075f5a;
+  color: #ffffff;
+}
+
+/* =====================================
+   STATISTICS
+===================================== */
+
+.hero-statistics {
+  display: none;
+  grid-template-columns: repeat(4, max-content);
+  align-items: center;
+  gap: 22px;
+
+  margin-top: 22px;
+}
+
+.hero-stat {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.hero-stat-icon {
+  width: 29px;
+  height: 29px;
+  flex-shrink: 0;
+  color: #087f78;
+}
+
+.hero-stat-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.hero-stat-content strong {
+  color: #102b45;
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.hero-stat-content span {
+  color: #344b5b;
+  font-size: var(--font-small);
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 1100px) {
+  .hero-content {
+    width: 65%;
+  }
+
+  .hero-statistics {
+    grid-template-columns: repeat(2, max-content);
+    gap: 15px 25px;
+  }
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 650px) {
+  .hero-section {
+    padding: 28px 0 22px;
+  }
+
+  .hero-section::before {
+    background: linear-gradient(
+      90deg,
+      rgba(234, 244, 250, 0.97),
+      rgba(234, 244, 250, 0.83)
+    );
+  }
+
+  .hero-image {
+    object-position: 65% center;
+  }
+
+  .hero-content {
+    width: 100%;
+  }
+
+  .hero-label {
+    font-size: var(--font-label);
+    letter-spacing: 1.5px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(2.25rem, 8vw, 3rem);
+    line-height: 1.06;
+    letter-spacing: -1.25px;
+  }
+
+  .hero-description {
+    font-size: var(--font-small);
+  }
+
+  .hero-actions {
+    gap: 9px;
+  }
+
+  .hero-btn {
+    padding: 11px 13px;
+    font-size: var(--font-label);
+  }
+
+  .hero-statistics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px 10px;
+    margin-top: 24px;
+  }
+
+  .hero-stat {
+    gap: 7px;
+  }
+
+  .hero-stat-icon {
+    width: 25px;
+    height: 25px;
+  }
+
+  .hero-stat-content strong {
+    font-size: var(--font-small);
+  }
+
+  .hero-stat-content span {
+    font-size: var(--font-label);
+  }
+}

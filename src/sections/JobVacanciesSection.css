@@ -1,0 +1,181 @@
+.vacancies-section {
+  width: calc(100% - 80px);
+  max-width: 1400px;
+  margin: 0 auto 18px;
+  padding: 14px 18px;
+  display: grid;
+  grid-template-columns: minmax(235px, 0.8fr) minmax(0, 1.7fr);
+  gap: 22px;
+  align-items: center;
+  border-radius: 12px;
+  background: linear-gradient(115deg, #092c48, #075d79);
+  color: #fff;
+}
+
+.vacancies-heading {
+  padding: 8px 6px;
+}
+
+.vacancies-eyebrow {
+  color: #c4e7e9;
+  font-size: var(--font-label);
+  font-weight: 750;
+  letter-spacing: 2px;
+}
+
+.vacancies-heading h2 {
+  margin: 8px 0;
+  font-size: var(--font-section-title);
+  line-height: 1.12;
+  letter-spacing: -0.5px;
+}
+
+.vacancies-heading p {
+  max-width: 280px;
+  margin: 0;
+  color: #e2edf2;
+  font-size: var(--font-body);
+  line-height: 1.5;
+}
+
+.vacancies-all-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 14px;
+  padding: 10px 14px;
+  border-radius: 5px;
+  background: #079b8b;
+  color: white;
+  font-size: var(--font-small);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.vacancies-list {
+  display: grid;
+  gap: 7px;
+  padding: 8px;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.vacancy-card {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 52px minmax(125px, 1fr) auto auto;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 9px;
+  border-bottom: 1px solid #e8eef1;
+}
+
+.vacancy-card:last-child {
+  border-bottom: 0;
+}
+
+.vacancy-avatar {
+  width: 48px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  color: #fff;
+  font-size: var(--font-label);
+  font-weight: 800;
+}
+
+.vacancy-avatar.sand { background: linear-gradient(140deg, #c98a42, #f0ce8f); }
+.vacancy-avatar.steel { background: linear-gradient(140deg, #304c60, #7b9aa9); }
+.vacancy-avatar.teal { background: linear-gradient(140deg, #087f78, #8dcac0); }
+
+.vacancy-info h3 {
+  margin: 0 0 5px;
+  color: #102b45;
+  font-size: var(--font-card-title);
+  line-height: 1.25;
+}
+
+.vacancy-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  color: #344b5b;
+  font-size: var(--font-label);
+}
+
+.vacancy-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.vacancy-meta-icon {
+  width: 12px;
+  height: 12px;
+  flex: 0 0 12px;
+  color: #102b45;
+}
+
+.vacancy-salary {
+  padding: 6px 8px;
+  border-radius: 5px;
+  background: #e4f8e9;
+  color: #183b2d;
+  font-size: var(--font-label);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.vacancy-apply {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 10px;
+  border: 1px solid #078b83;
+  border-radius: 5px;
+  color: #102b45;
+  font-size: var(--font-label);
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+@media (max-width: 1000px) {
+  .vacancies-section {
+    width: calc(100% - 50px);
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 650px) {
+  .vacancies-section {
+    width: calc(100% - 30px);
+    padding: 14px;
+  }
+
+  .vacancy-card {
+    grid-template-columns: 42px minmax(0, 1fr) auto;
+    gap: 9px;
+    padding: 8px 2px;
+  }
+
+  .vacancy-avatar {
+    width: 40px;
+    height: 40px;
+  }
+
+  .vacancy-salary {
+    grid-column: 2;
+    justify-self: start;
+    font-size: var(--font-label);
+  }
+
+  .vacancy-apply {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+    padding: 6px 7px;
+    font-size: var(--font-label);
+  }
+}
