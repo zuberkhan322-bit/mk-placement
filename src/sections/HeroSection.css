@@ -68,7 +68,7 @@
 }
 
 .hero-content h1 span {
-  color: #087f78;
+  color: #0987a3;
 }
 
 .hero-description {
@@ -99,7 +99,7 @@
 
   padding: 11px 19px;
 
-  border: 1px solid #087f78;
+  border: 1px solid #0987a3;
   border-radius: 5px;
 
   font-size: var(--font-small);
@@ -116,7 +116,7 @@
 
 .hero-btn-primary {
   display: none;
-  background: #087f78;
+  background: #0987a3;
   color: #ffffff;
 }
 
@@ -125,7 +125,7 @@
 }
 
 .hero-btn-secondary {
-  background: #087f78;
+  background: #0987a3;
   color: #ffffff;
 }
 
@@ -157,7 +157,7 @@
   width: 29px;
   height: 29px;
   flex-shrink: 0;
-  color: #087f78;
+  color: #0987a3;
 }
 
 .hero-stat-content {

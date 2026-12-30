@@ -28,7 +28,7 @@
 }
 
 .industries-eyebrow {
-  color: #087f78;
+  color: #0987a3;
   font-size: var(--font-label);
   font-weight: 800;
   letter-spacing: 1.8px;
@@ -47,7 +47,7 @@
   height: 3px;
   margin-bottom: 16px;
   border-radius: 2px;
-  background: #078f88;
+  background: #0987a3;
 }
 
 .industries-intro p {
@@ -97,7 +97,7 @@
 .industry-card-copy svg {
   width: 40px;
   height: 40px;
-  color: #078f88;
+  color: #0987a3;
   stroke-width: 1.4;
 }
 

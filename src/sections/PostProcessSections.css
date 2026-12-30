@@ -1,5 +1,5 @@
 .closing-eyebrow {
-  color: #087f78;
+  color: #0987a3;
   font-size: var(--font-label);
   font-weight: 800;
   letter-spacing: 1.8px;
@@ -83,7 +83,7 @@
 }
 
 .trust-stat:last-child { border-bottom: 0; }
-.trust-stat-icon { color: #087f78; font-size: 23px; }
+.trust-stat-icon { color: #0987a3; font-size: 23px; }
 .trust-stat p { display: flex; flex-direction: column; gap: 1px; margin: 0; color: #102b45; }
 .trust-stat strong { font-size: var(--font-body); line-height: 1.2; }
 .trust-stat p span { font-size: var(--font-label); }
@@ -117,10 +117,10 @@
   background: #fff;
 }
 
-.quote-mark { position: absolute; top: 3px; left: 12px; color: #087f78; font-size: 32px; font-weight: 800; line-height: 1; }
+.quote-mark { position: absolute; top: 3px; left: 12px; color: #0987a3; font-size: 32px; font-weight: 800; line-height: 1; }
 .testimonial-card blockquote { min-height: 54px; margin: 0; color: #102b45; font-size: var(--font-body); line-height: 1.4; }
 .testimonial-author { display: flex; align-items: center; gap: 8px; }
-.testimonial-author > span { width: 29px; height: 29px; display: grid; place-items: center; border-radius: 50%; background: #e1efef; color: #087f78; font-size: var(--font-label); font-weight: 800; }
+.testimonial-author > span { width: 29px; height: 29px; display: grid; place-items: center; border-radius: 50%; background: #e1efef; color: #0987a3; font-size: var(--font-label); font-weight: 800; }
 .testimonial-author p { display: flex; flex-direction: column; gap: 2px; margin: 0; color: #102b45; font-size: var(--font-small); }
 .testimonial-author small { color: #344b5b; font-size: var(--font-label); }
 
@@ -138,7 +138,7 @@
 .client-wordmarks span { color: #40515d; font-size: var(--font-small); font-weight: 800; text-align: center; }
 .client-wordmarks span:first-child { font-size: 18px; letter-spacing: -1px; }
 .client-wordmarks span:nth-child(4) { color: #ef7900; font-size: 17px; }
-.client-wordmarks span:last-child { color: #087f78; font-size: 16px; }
+.client-wordmarks span:last-child { color: #0987a3; font-size: 16px; }
 
 .hire-cta {
   width: calc(100% - 40px);
@@ -151,7 +151,7 @@
   justify-content: space-between;
   gap: 20px;
   border-radius: 11px;
-  background: linear-gradient(105deg, #07536c, #087f78);
+  background: linear-gradient(105deg, #07536c, #0987a3);
   color: #fff;
 }
 
