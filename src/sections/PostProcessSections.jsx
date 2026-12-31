@@ -1,18 +1,11 @@
 import './PostProcessSections.css'
 
 const benefits = [
-  'Verified and skilled workforce',
-  'Strong presence in Saudi Arabia & GCC',
-  'End-to-end recruitment and deployment',
-  'Compliance with international standards',
-  'Dedicated support for employers and candidates'
-]
-
-const stats = [
-  ['5,000+', 'Candidates Deployed'],
-  ['100+', 'Global Employers'],
-  ['6+', 'GCC Countries'],
-  ['10+', 'Years of Experience']
+  { text: 'Verified and skilled workforce', icon: <><circle cx="12" cy="8" r="3.2" /><circle cx="5.5" cy="10" r="2.4" /><circle cx="18.5" cy="10" r="2.4" /><path d="M5 20v-1.2a7 7 0 0 1 14 0V20H5Z" /><path d="M1.5 19v-1a4.5 4.5 0 0 1 4-4.5M22.5 19v-1a4.5 4.5 0 0 0-4-4.5" /></> },
+  { text: 'End-to-end recruitment and deployment', icon: <><path d="m12 2 9 4.8-9 4.8-9-4.8L12 2Z" /><path d="m3 12 9 4.8 9-4.8M3 17.2 12 22l9-4.8" /></> },
+  { text: 'Dedicated support for employers and candidates', icon: <><path d="m2 9 4-4 4 1 2 3 2-2 4-1 4 4-4 5-3-1-3 3a2 2 0 0 1-3-2l-2 1a2 2 0 0 1-3-2l-2-1 2-4Z" /><path d="m8 13 2 2m2-3 3 3m-7 0 2 2" /></> },
+  { text: 'Strong presence in Saudi Arabia & GCC', icon: <><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" /><circle cx="12" cy="10" r="3" /></> },
+  { text: 'Compliance with international standards', icon: <><path d="M12 2 20 5v6c0 5-3.5 8.5-8 11-4.5-2.5-8-6-8-11V5l8-3Z" /><path d="m8 12 2.5 2.5L16 9" /></> }
 ]
 
 const testimonials = [
@@ -31,16 +24,14 @@ function PostProcessSections() {
           <span className="closing-eyebrow">WHY CHOOSE MK PLACEMENT</span>
           <h2>Your Trusted Manpower Partner</h2>
           <ul>
-            {benefits.map((benefit) => <li key={benefit}><span aria-hidden="true">✓</span>{benefit}</li>)}
+            {benefits.map(({ text, icon }) => (
+              <li key={text}>
+                <span className="trust-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24">{icon}</svg></span>
+                <span className="trust-benefit-divider" aria-hidden="true"></span>
+                <span className="trust-benefit-text">{text}</span>
+              </li>
+            ))}
           </ul>
-        </div>
-        <div className="trust-stats">
-          {stats.map(([value, label]) => (
-            <div className="trust-stat" key={label}>
-              <span className="trust-stat-icon" aria-hidden="true">✦</span>
-              <p><strong>{value}</strong><span>{label}</span></p>
-            </div>
-          ))}
         </div>
       </section>
 

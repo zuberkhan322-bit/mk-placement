@@ -63,7 +63,7 @@
   z-index: 1;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+  gap: 24px;
   width: 100%;
   max-width: 1050px;
   margin: 0 auto;
@@ -81,6 +81,7 @@
   border-radius: 20px;
   background: rgba(255, 255, 255, 0.94);
   box-shadow: 0 7px 16px rgba(16, 43, 69, 0.07);
+  padding: 12px 0;
 }
 
 .industry-card-copy {
@@ -102,7 +103,7 @@
 }
 
 .industry-card-divider {
-  width: 1.25px;
+  width: 1px;
   height: 62px;
   background: #79c7c5;
 }

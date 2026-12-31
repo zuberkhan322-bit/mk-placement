@@ -1,5 +1,5 @@
 .closing-eyebrow {
-  color: #0987a3;
+  color: #00d8cb;
   font-size: var(--font-label);
   font-weight: 800;
   letter-spacing: 1.8px;
@@ -14,57 +14,85 @@
 }
 
 .trust-section {
-  display: grid;
-  grid-template-columns: 1.7fr 0.7fr;
-  gap: 14px;
-  min-height: 170px;
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  max-width: none;
+  min-height: clamp(450px, 33.4vw, 725px);
+  margin: 0;
+  padding: clamp(38px, 4vw, 66px) max(40px, calc((100vw - 1970px) / 2));
   overflow: hidden;
-  border: 1px solid #e1eaf0;
-  border-radius: 11px;
-  background: linear-gradient(110deg, #f4f9fa 0%, #fff 60%, #eaf4f7 100%);
+  background: #001b2d url('../assets/why-choose-us.png') center / 100% 100% no-repeat;
 }
 
 .trust-copy {
-  padding: 16px 22px;
+  position: relative;
+  z-index: 1;
+  width: min(1330px, 62vw);
+  padding: 0;
 }
 
 .trust-copy h2 {
   margin: 5px 0 8px;
-  color: #102b45;
+  color: #f7fbff;
   font-size: var(--font-section-title);
   line-height: 1.15;
 }
 
 .trust-copy ul {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 6px 18px;
-  margin: 0;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 30px;
+  margin: 30px 0 0;
   padding: 0;
   list-style: none;
 }
 
 .trust-copy li {
-  display: flex;
-  align-items: flex-start;
-  gap: 7px;
-  color: #102b45;
+  position: relative;
+  grid-column: span 4;
+  /* min-height: 162px; */
+  display: grid;
+  grid-template-columns: 42px 2px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  padding: 12px 10px 12px 22px;
+  border: 1.5px solid rgba(38, 207, 231, .72);
+  border-radius: 12px;
+  background: rgba(0, 25, 43, .48);
+  box-shadow: 0 0 10px rgba(0, 220, 243, .18);
+  color: #fff;
   font-size: var(--font-body);
   line-height: 1.4;
 }
 
-.trust-copy li span {
-  width: 15px;
-  height: 15px;
-  flex: 0 0 15px;
+.trust-copy li:nth-child(4),
+.trust-copy li:nth-child(5) { grid-column: span 5; }
+
+.trust-benefit-icon {
+  width: 40px;
+  height: 40px;
   display: grid;
   place-items: center;
-  border-radius: 50%;
-  background: #0b9b67;
-  color: white;
-  font-size: var(--font-small);
-  font-weight: 800;
 }
+
+.trust-benefit-icon svg {
+  width: 40px;
+  height: 40px;
+  fill: none;
+  stroke: #00d8cb;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.trust-benefit-divider {
+  width: 1px;
+  height: 62px;
+  background: #00cbd4;
+}
+
+.trust-benefit-text { min-width: 0; }
 
 .trust-stats {
   padding: 10px 18px;
@@ -161,18 +189,22 @@
 
 @media (max-width: 900px) {
   .trust-section, .testimonials-section, .clients-section { width: calc(100% - 50px); }
-  .trust-section { grid-template-columns: 1.4fr 0.8fr; }
+  .trust-section { width: 100%; padding: 38px 25px; background-position: 60% center; }
+  .trust-copy { width: min(100%, 800px); }
+  .trust-copy ul { gap: 16px; }
+  .trust-copy li { min-height: 125px; padding: 12px 8px 12px 15px; grid-template-columns: 40px 2px minmax(0, 1fr); gap: 9px; }
+  .trust-benefit-icon, .trust-benefit-icon svg { width: 40px; height: 40px; }
+  .trust-benefit-divider { height: 54px; }
   .testimonials-section { grid-template-columns: 1fr; }
   .testimonials-heading h2 br { display: none; }
 }
 
 @media (max-width: 600px) {
   .trust-section, .testimonials-section, .clients-section { width: calc(100% - 30px); }
-  .trust-section { grid-template-columns: 1fr; }
-  .trust-copy { padding: 16px; }
-  .trust-copy ul { grid-template-columns: 1fr; }
-  .trust-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid #e1eaf0; border-left: 0; }
-  .trust-stat { gap: 7px; }
+  .trust-section { width: 100%; min-height: 0; padding: 34px 15px; background-position: 63% center; }
+  .trust-copy { width: 100%; }
+  .trust-copy ul { grid-template-columns: 1fr; gap: 12px; margin-top: 24px; }
+  .trust-copy li, .trust-copy li:nth-child(4), .trust-copy li:nth-child(5) { grid-column: 1; min-height: 100px; padding: 12px 8px 12px 15px; }
   .testimonials-section { gap: 10px; }
   .testimonial-list { grid-template-columns: 1fr; }
   .testimonial-card { min-height: 0; }
